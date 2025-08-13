@@ -1,6 +1,6 @@
 import studentManagement from "./project_Images/studentManagement.png"
 import bookManagement from "./project_Images/bookManagement.png"
-import todoApp from "./project_Images/todoApp.png"
+import forever from "./project_Images/forever.png"
 import shoppyGlobe from "./project_Images/shoppyGlobe.png"
 import youtubeClone from "./project_Images/youtubeClone.png"
 import weatherApp from "./project_Images/weatherApp.png"
@@ -21,8 +21,8 @@ const mywork_data = [
   {
     w_no: 3,
     w_name: "Web Design",
-    w_img: todoApp,
-    w_link: "https://todoappmine2.netlify.app/"
+    w_img: forever,
+    w_link: "https://ecommerce-app-frontend-an2e.onrender.com/"
   },
   {
     w_no: 4,
